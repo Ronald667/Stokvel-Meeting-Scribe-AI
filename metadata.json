@@ -1,0 +1,6 @@
+{
+  "name": "Stokvel & Meeting Scribe AI",
+  "description": "AI-powered multilingual meeting assistant and Stokvel minutes recorder with support for Sepedi, isiZulu, isiXhosa, and more.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
